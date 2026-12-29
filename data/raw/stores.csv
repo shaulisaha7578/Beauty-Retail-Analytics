@@ -1,0 +1,16 @@
+store_id,store_name,city,region,rep_id
+S01,Delhi Store,Delhi,North,R03
+S02,Gurugram Store,Gurugram,North,R04
+S03,Lucknow Store,Lucknow,North,R03
+S04,Jaipur Store,Jaipur,North,R04
+S05,Bengaluru Store,Bengaluru,South,R07
+S06,Chennai Store,Chennai,South,R08
+S07,Hyderabad Store,Hyderabad,South,R07
+S08,Kochi Store,Kochi,South,R08
+S09,Kolkata Store,Kolkata,East,R11
+S10,Bhubaneswar Store,Bhubaneswar,East,R12
+S11,Patna Store,Patna,East,R11
+S12,Mumbai Store,Mumbai,West,R15
+S13,Pune Store,Pune,West,R16
+S14,Ahmedabad Store,Ahmedabad,West,R15
+S15,Surat Store,Surat,West,R16

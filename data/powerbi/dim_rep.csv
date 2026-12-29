@@ -1,0 +1,17 @@
+rep_id,rep_name,region,team
+R01,Aditi Rao,North,Website
+R02,Karan Mehta,North,Marketplace
+R03,Neha Kapoor,North,Retail
+R04,Rohit Sinha,North,Retail
+R05,Priya Nair,South,Website
+R06,Arjun Iyer,South,Marketplace
+R07,Divya Menon,South,Retail
+R08,Sanjay Reddy,South,Retail
+R09,Ananya Ghosh,East,Website
+R10,Vikram Das,East,Marketplace
+R11,Ritika Sen,East,Retail
+R12,Manish Jha,East,Retail
+R13,Sneha Patil,West,Website
+R14,Imran Shaikh,West,Marketplace
+R15,Pooja Desai,West,Retail
+R16,Nikhil Joshi,West,Retail

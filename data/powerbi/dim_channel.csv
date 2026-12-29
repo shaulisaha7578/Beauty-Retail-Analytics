@@ -1,0 +1,5 @@
+channel_id,channel_name,channel_type,channel_fee_rate
+CH1,Own Website,Online,0.03
+CH2,Marketplace A,Online,0.18
+CH3,Marketplace B,Online,0.26
+CH4,Retail Stores,Offline,0.12

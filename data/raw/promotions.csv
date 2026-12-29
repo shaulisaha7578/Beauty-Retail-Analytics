@@ -1,0 +1,13 @@
+promo_id,promo_name,start_date,end_date,discount_pct,applies_to
+P01,Summer Glow,2024-05-10,2024-05-20,0.15,All
+P02,Mid-Year Sale,2024-07-12,2024-07-21,0.2,Online
+P03,Festive Beauty Fest,2024-10-15,2024-11-03,0.25,All
+P04,Winter Care,2024-12-18,2024-12-31,0.15,All
+P05,Valentine Edit,2025-02-07,2025-02-14,0.15,All
+P06,Summer Glow 2,2025-05-09,2025-05-19,0.15,All
+P07,Mid-Year Sale 2,2025-07-11,2025-07-20,0.2,Online
+P08,Marketplace Mega Deal,2025-08-20,2025-09-10,0.4,Marketplace B
+P09,Festive Beauty Fest 2,2025-10-05,2025-10-24,0.25,All
+P10,Winter Care 2,2025-12-18,2025-12-31,0.15,All
+P11,Clearance Blast,2026-01-15,2026-02-05,0.4,Marketplace B
+P12,Valentine Edit 2,2026-02-07,2026-02-14,0.15,All

@@ -1,0 +1,68 @@
+// Power BI measures. Create each with Modeling > New measure (paste one at a time).
+// First create the date table with Modeling > New table:
+
+dim_date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2024, 4, 1 ), DATE ( 2026, 3, 31 ) ),
+    "Fiscal Year", "FY" & RIGHT ( YEAR ( [Date] ) + IF ( MONTH ( [Date] ) >= 4, 1, 0 ), 2 ),
+    "Month", FORMAT ( [Date], "MMM yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+)
+
+// ---------- core money measures ----------
+Gross Sales = SUM ( fact_sales[gross_sales] )
+
+Net Revenue = SUM ( fact_sales[net_revenue] )
+
+Contribution Margin = SUM ( fact_sales[contribution_margin] )
+
+CM % = DIVIDE ( [Contribution Margin], [Net Revenue] )
+
+Orders = CALCULATE ( DISTINCTCOUNT ( fact_sales[order_id] ), fact_sales[order_status] <> "Cancelled" )
+
+// ---------- year on year (pick FY26 in the slicer) ----------
+Net Revenue LY = CALCULATE ( [Net Revenue], SAMEPERIODLASTYEAR ( dim_date[Date] ) )
+
+Revenue Growth % = DIVIDE ( [Net Revenue] - [Net Revenue LY], [Net Revenue LY] )
+
+CM % LY = CALCULATE ( [CM %], SAMEPERIODLASTYEAR ( dim_date[Date] ) )
+
+CM Change (pts) = IF ( NOT ISBLANK ( [CM % LY] ), ( [CM %] - [CM % LY] ) * 100 )
+
+// ---------- leakage ----------
+Discount % = DIVIDE ( SUM ( fact_sales[discount_amount] ), [Gross Sales] )
+
+Non-Promo Discount % =
+CALCULATE ( [Discount %], fact_sales[promo_id] = "NONE" )
+
+Return Rate % =
+DIVIDE (
+    CALCULATE ( SUM ( fact_sales[quantity] ), fact_sales[order_status] = "Returned" ),
+    CALCULATE ( SUM ( fact_sales[quantity] ), fact_sales[order_status] <> "Cancelled" )
+)
+
+Shipping % = DIVIDE ( SUM ( fact_sales[shipping_cost] ), [Net Revenue] )
+
+// ---------- targets ----------
+Target = SUM ( fact_targets[target_net_revenue] )
+
+Attainment % = DIVIDE ( [Net Revenue], [Target] )
+
+// ---------- margin waterfall ----------
+// First create this helper table with Modeling > New table:
+waterfall_steps =
+DATATABLE ( "Step", STRING, "Sort", INTEGER,
+    { { "Gross sales", 1 }, { "Discounts", 2 }, { "Returns", 3 }, { "Product cost", 4 },
+      { "Return write-off", 5 }, { "Channel fees", 6 }, { "Shipping", 7 } } )
+
+Waterfall Value =
+SWITCH ( SELECTEDVALUE ( waterfall_steps[Sort] ),
+    1, [Gross Sales],
+    2, - SUM ( fact_sales[discount_amount] ),
+    3, - SUM ( fact_sales[returns_amount] ),
+    4, - SUM ( fact_sales[product_cost] ),
+    5, - SUM ( fact_sales[return_writeoff] ),
+    6, - SUM ( fact_sales[channel_fee] ),
+    7, - SUM ( fact_sales[shipping_cost] ),
+    [Contribution Margin]
+)

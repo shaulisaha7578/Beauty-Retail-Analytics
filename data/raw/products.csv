@@ -1,0 +1,41 @@
+sku,product_name,category,sub_category,mrp
+BR-001,Vitamin C Serum,Skincare,Serum,699
+BR-002,Niacinamide Serum,Skincare,Serum,599
+BR-003,Hyaluronic Serum,Skincare,Serum,649
+BR-004,Retinol Night Serum,Skincare,Serum,899
+BR-005,Peptide Serum,Skincare,Serum,1099
+BR-006,Daily Sunscreen SPF50,Skincare,Sunscreen,499
+BR-007,Matte Sunscreen SPF50,Skincare,Sunscreen,549
+BR-008,Tinted Sunscreen SPF40,Skincare,Sunscreen,599
+BR-009,Kids Sunscreen SPF30,Skincare,Sunscreen,449
+BR-010,Gel Moisturiser,Skincare,Moisturiser,399
+BR-011,Ceramide Cream,Skincare,Moisturiser,549
+BR-012,Night Repair Cream,Skincare,Moisturiser,799
+BR-013,Oil-Free Lotion,Skincare,Moisturiser,349
+BR-014,Foaming Face Wash,Skincare,Cleanser,249
+BR-015,Gentle Cleanser,Skincare,Cleanser,299
+BR-016,Clay Cleanser,Skincare,Cleanser,329
+BR-017,Micellar Water,Skincare,Cleanser,279
+BR-018,Clay Mask,Skincare,Mask,449
+BR-019,Sheet Mask Pack,Skincare,Mask,299
+BR-020,Overnight Mask,Skincare,Mask,599
+BR-021,Skin Tint Foundation,Makeup,Foundation,899
+BR-022,Matte Foundation,Makeup,Foundation,999
+BR-023,Serum Foundation,Makeup,Foundation,1199
+BR-024,Matte Lipstick,Makeup,Lipstick,499
+BR-025,Creme Lipstick,Makeup,Lipstick,549
+BR-026,Liquid Lipstick,Makeup,Lipstick,599
+BR-027,Lip Tint,Makeup,Lipstick,349
+BR-028,Lip Gloss,Makeup,Lipstick,399
+BR-029,Kajal,Makeup,Eye,199
+BR-030,Liquid Eyeliner,Makeup,Eye,299
+BR-031,Volume Mascara,Makeup,Eye,499
+BR-032,Nude Eye Palette,Makeup,Eye,1299
+BR-033,Compact Powder,Makeup,Face,349
+BR-034,Cream Blush,Makeup,Face,449
+BR-035,Liquid Highlighter,Makeup,Face,549
+BR-036,Makeup Primer,Makeup,Face,599
+BR-037,Setting Spray,Makeup,Face,649
+BR-038,Blending Sponge,Accessories,Tools,249
+BR-039,Brush Set,Accessories,Tools,1199
+BR-040,Lash Curler,Accessories,Tools,299
